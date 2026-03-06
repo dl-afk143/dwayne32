@@ -1,6 +1,7 @@
 <?php
 session_start();
-?>
+
+
     $name = $_POST["name"];
     $age = $_POST["age"];
     $course = $_POST["course"];
@@ -27,7 +28,8 @@ session_start();
                 <h5>Your Age: <?=  $age ?></h5>
                 <h5>Your Course: <?= $course ?></h5>
                 <h5>Your Email Adress: <?= $email ?></h5>
-                <h5>Your Gender: <?= $hobbies ?></h5>
+                <h5>Your Gender: <?= $gender ?></h5>
+                <h5>Your Hobbies: <?= $hobbies ?></h5>
     </div>
 </body>
 </html> 
