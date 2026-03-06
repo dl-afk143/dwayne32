@@ -1,58 +1,108 @@
 <?php
-    session_start();
+session_start();
 ?>
 
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile Form</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
 </head>
 <body>
-    <div class="container">
-        <div class="row my-4">
-            <div class="col mx-2 shadow p-3">
-                <h1 class=text-center>Profile Form Page</h1>
-                <form action="profile.php" method="post" target="_blank">
-                <div class="row">
-                    <label class="form-label" form="name">Full Name</label>
-                    <input type="text" name="name" id="name" class="form-control"><br>
-                    <label class="form-label" form="age">Age</label>
-                    <input type="number" name="age" id="age" class="form-control"><br>
 
-                    <label class="form-label" form="course">Course</label>
-                    <input type="text" name="course" id="course" class="form-control"><br>
+<div class="container">
+<div class="row my-4">
+<div class="col-md-8 mx-auto shadow p-4">
 
-                    <label class="form-label" form="email_adress">Email Adress</label>
-                    <input type="email" name="email_adress" id="email_adress" class="form-control"><br>
-                    
-                    <div class="form-check">
-                        <input type="radio" class="form-check-input" name="gender" id="gender"
-                        value="Male"><label for="gender" class="form-check-label">Female</label>
-                    </div>
-                    <div class="form-check">
-                        <input type="radio" class="form-check-input" name="gender" id="gender"
-                        value="Female"><label for="gender" class="form-check-label">Female</label>
+<h1 class="text-center">Profile Form Page</h1>
 
-                    </div>
-                    <div class="checkbox" id="hobbies" name="hobbies" value="Hobbies">
-                        <h5>Select Your Hobbies</h5>
-                        <input type="checkbox" name="hobby">Reading<br>
-                        <input type="checkbox" name="hobby">Music<br>
-                        <input type="checkbox" name="hobby">Cooking <br>
-                        <input type="checkbox" name="hobby">Gaming<br>
-                        <input type="checkbox" name="hobby">Sports<br>
-                    </div>
-                    <h5>Short Biography</h5>
-                    <input type="textarea" name="bio">
+<form action="profile.php" method="POST" enctype="multipart/form-data">
 
-                    <label for="myfile">Select a file:</label>
-                    <input type="file" id="myfile" name="myfile">
-                </form>
+<div class="mb-3">
+<label for="name" class="form-label">Full Name</label>
+<input type="text" name="name" id="name" class="form-control">
+</div>
 
-    </div>
-    
+<div class="mb-3">
+<label for="age" class="form-label">Age</label>
+<input type="number" name="age" id="age" class="form-control">
+</div>
+
+<div class="mb-3">
+<label for="course" class="form-label">Course</label>
+<input type="text" name="course" id="course" class="form-control">
+</div>
+
+<div class="mb-3">
+<label for="email_address" class="form-label">Email Address</label>
+<input type="email" name="email_address" id="email_add  ress" class="form-control">
+</div>
+
+<h5>Gender</h5>
+
+<div class="form-check">
+<input type="radio" class="form-check-input" name="gender" id="male" value="Male">
+<label for="male" class="form-check-label">Male</label>
+</div>
+
+<div class="form-check">
+<input type="radio" class="form-check-input" name="gender" id="female" value="Female">
+<label for="female" class="form-check-label">Female</label>
+</div>
+
+<h5>Select Your Hobbies</h5>
+
+<div class="form-check">
+<input type="checkbox" class="form-check-input" name="hobbies" id="hobbies" value="Reading">
+<label for="reading" class="form-check-label">Reading</label>
+</div>
+
+<div class="form-check">
+<input type="checkbox" class="form-check-input" name="hobbies" id="hobbies" value="Music">
+<label for="music" class="form-check-label">Music</label>
+</div>
+
+<div class="form-check">
+<input type="checkbox" class="form-check-input" name="hobbies" id="hobbies" value="Cooking">
+<label for="cooking" class="form-check-label">Cooking</label>
+</div>
+
+<div class="form-check">
+<input type="checkbox" class="form-check-input" name="hobbies" id="hobbies" value="Gaming">
+<label for="gaming" class="form-check-label">Gaming</label>
+</div>
+
+<div class="form-check">
+<input type="checkbox" class="form-check-input" name="hobbies" id="hobbies" value="Sports">
+<label for="sports" class="form-check-label">Sports</label>
+</div>
+
+</form>
+
+<div class="mt-3">
+<label class="form-label">Short Biography</label>
+<textarea name="bio" class="form-control"></textarea>
+</div>
+
+<div class="mt-3">
+<form method="POST" enctype="multipart/form-data">
+<input type="file" name="fileToUpload">
+<button type="submit">Upload</button>
+</form>
+
+<div class="mt-4">
+<input type="submit" name="submit" value="Submit Form" class="btn btn-primary w-100">
+</div>
+
+</form>
+
+</div>
+</div>
+</div>
+
 </body>
 </html>
